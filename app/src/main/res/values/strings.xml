@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora IMC</string>
+    <string name="titulo_app">Calculadora de IMC</string>
+    <string name="label_peso">Peso (kg)</string>
+    <string name="hint_peso">Ex.: 70.5</string>
+    <string name="label_altura">Altura (m)</string>
+    <string name="hint_altura">Ex.: 1.75 ou 175</string>
+    <string name="btn_calcular">Calcular IMC</string>
+    <string name="resultado_padrao">Preencha peso e altura e toque em Calcular IMC.</string>
+    <string name="resultado_formato">IMC: %1$s
+Classificação: %2$s</string>
+    <string name="erro_peso_invalido">Informe um peso válido maior que zero</string>
+    <string name="erro_altura_invalida">Informe uma altura válida maior que zero</string>
+    <string name="cat_abaixo_peso">Abaixo do peso</string>
+    <string name="cat_peso_normal">Peso normal</string>
+    <string name="cat_sobrepeso">Sobrepeso</string>
+    <string name="cat_obesidade_1">Obesidade Grau I</string>
+    <string name="cat_obesidade_2">Obesidade Grau II</string>
+    <string name="cat_obesidade_3">Obesidade Grau III</string>
+</resources>
